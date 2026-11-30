@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faculty Finder - Faculty Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="faculty-dashboard-page">
+
+  <header>
+    <h1>Faculty Dashboard</h1>
+    <div class="header-right">
+      <span id="welcome-text"></span>
+      <button id="logout-button" type="button">Logout</button>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- A. Manage Availability -->
+    <section class="box">
+      <h2>Manage Availability</h2>
+
+      <form id="availability-form">
+        <label for="status-select">Current Availability</label>
+        <select id="status-select">
+          <option value="Available">Available</option>
+          <option value="Busy">Busy</option>
+          <option value="Not Available">Not Available</option>
+        </select>
+
+        <label for="time-slots">Available Time Slots / Free Time (example: 10:00 AM - 12:00 PM, 2:00 PM - 4:00 PM)</label>
+        <input type="text" id="time-slots">
+
+        <h3>Weekly Availability</h3>
+        <label for="day-Monday">Monday</label>
+        <input type="text" id="day-Monday" placeholder="Example: 10:00 AM - 12:00 PM">
+
+        <label for="day-Tuesday">Tuesday</label>
+        <input type="text" id="day-Tuesday" placeholder="Example: 10:00 AM - 12:00 PM">
+
+        <label for="day-Wednesday">Wednesday</label>
+        <input type="text" id="day-Wednesday" placeholder="Example: 10:00 AM - 12:00 PM">
+
+        <label for="day-Thursday">Thursday</label>
+        <input type="text" id="day-Thursday" placeholder="Example: 10:00 AM - 12:00 PM">
+
+        <label for="day-Friday">Friday</label>
+        <input type="text" id="day-Friday" placeholder="Example: 10:00 AM - 12:00 PM">
+
+        <label for="day-Saturday">Saturday</label>
+        <input type="text" id="day-Saturday" placeholder="Example: 10:00 AM - 12:00 PM">
+
+        <button type="submit">Save Availability</button>
+      </form>
+      <p id="availability-message" class="message"></p>
+    </section>
+
+    <!-- B. Update Location -->
+    <section class="box">
+      <h2>Update Location and Details</h2>
+
+      <form id="location-form">
+        <label for="location-input">Current Location</label>
+        <input type="text" id="location-input" placeholder="Example: Block A, Room 204">
+
+        <label for="cabin-input">Cabin Number</label>
+        <input type="text" id="cabin-input" placeholder="Example: A-204">
+
+        <label for="department-input">Department</label>
+        <input type="text" id="department-input" placeholder="Example: Computer Science">
+
+        <button type="submit">Save Changes</button>
+      </form>
+      <p id="location-message" class="message"></p>
+    </section>
+
+    <!-- C. Student Messages / Notifications -->
+    <section class="box">
+      <h2>Student Messages / Notifications</h2>
+      <p id="notification-text" class="message"></p>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Student Name</th>
+              <th>Reg. No.</th>
+              <th>Last Message</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="student-list"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Chat area (hidden until a student is selected) -->
+    <section id="faculty-chat-section" class="box hidden">
+      <h2>Conversation</h2>
+      <p>Student: <strong id="chat-student-name"></strong></p>
+
+      <div id="faculty-chat-box" class="chat-box"></div>
+
+      <label for="reply-text">Type your reply</label>
+      <input type="text" id="reply-text" placeholder="Type a reply">
+      <button id="send-reply-button" type="button">Send Reply</button>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Note: This project uses localStorage for demonstration purposes only. It is not a secure solution for a real university system.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

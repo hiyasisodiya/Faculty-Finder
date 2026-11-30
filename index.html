@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faculty Finder - Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="login-page">
+
+  <header>
+    <h1>Faculty Finder</h1>
+  </header>
+
+  <main class="container">
+    <h2>Welcome! Please choose your login type</h2>
+
+    <div class="button-row">
+      <button id="show-student-login" type="button">Student Login</button>
+      <button id="show-faculty-login" type="button">Faculty Login</button>
+    </div>
+
+    <!-- Student login form (hidden at first) -->
+    <section id="student-login-section" class="box hidden">
+      <h2>Student Login</h2>
+      <form id="student-login-form">
+        <label for="student-login-regno">Registration Number</label>
+        <input type="text" id="student-login-regno" required>
+
+        <label for="student-login-password">Password</label>
+        <input type="password" id="student-login-password" required>
+
+        <button type="submit">Login</button>
+      </form>
+      <p id="student-login-message" class="message"></p>
+      <p>New student? <a href="student-register.html">Register here</a></p>
+    </section>
+
+    <!-- Faculty login form (hidden at first) -->
+    <section id="faculty-login-section" class="box hidden">
+      <h2>Faculty Login</h2>
+      <form id="faculty-login-form">
+        <label for="faculty-login-regno">Faculty Registration Number</label>
+        <input type="text" id="faculty-login-regno" required>
+
+        <label for="faculty-login-password">Password</label>
+        <input type="password" id="faculty-login-password" required>
+
+        <button type="submit">Login</button>
+      </form>
+      <p id="faculty-login-message" class="message"></p>
+      <p>New faculty member? <a href="faculty-register.html">Register here</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Note: This project uses localStorage for demonstration purposes only. It is not a secure solution for a real university system.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

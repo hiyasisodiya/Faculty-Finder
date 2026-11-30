@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faculty Finder - Student Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="student-register-page">
+
+  <header>
+    <h1>Faculty Finder</h1>
+  </header>
+
+  <main class="container">
+    <section class="box">
+      <h2>Student Registration</h2>
+
+      <form id="register-form">
+        <label for="register-name">Name</label>
+        <input type="text" id="register-name" required>
+
+        <label for="register-regno">Registration Number</label>
+        <input type="text" id="register-regno" required>
+
+        <label for="register-email">Email ID</label>
+        <input type="email" id="register-email" required>
+
+        <label for="register-password">Password</label>
+        <input type="password" id="register-password" required>
+
+        <label for="register-confirm">Confirm Password</label>
+        <input type="password" id="register-confirm" required>
+
+        <button type="submit">Register</button>
+      </form>
+
+      <p id="register-message" class="message"></p>
+      <p>Already registered? <a href="index.html">Go to Login</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Note: This project uses localStorage for demonstration purposes only. It is not a secure solution for a real university system.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

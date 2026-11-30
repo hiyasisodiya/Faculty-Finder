@@ -1,0 +1,186 @@
+/* ===== Basic page settings ===== */
+body {
+  font-family: Arial, sans-serif;
+  background-color: white;
+  color: #222222;
+  margin: 0;
+  padding: 0;
+  line-height: 1.5;
+}
+
+/* ===== Headings (dark blue) ===== */
+h1, h2, h3 {
+  color: #003366;
+}
+
+/* ===== Header at the top of each page ===== */
+header {
+  border-bottom: 2px solid #003366;
+  padding: 10px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  margin: 5px 0;
+}
+
+.header-right {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+/* ===== Main content area ===== */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* ===== A simple box around each section ===== */
+.box {
+  border: 1px solid #cccccc;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+/* ===== Forms ===== */
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+input, select, textarea {
+  width: 100%;
+  max-width: 500px;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #999999;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+/* ===== Buttons ===== */
+button {
+  background-color: #003366;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  margin-top: 12px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0055a5;
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* ===== Tables ===== */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 10px;
+}
+
+th, td {
+  border: 1px solid #999999;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background-color: #e6eef7;
+  color: #003366;
+}
+
+/* ===== Messages (success and error) ===== */
+.message {
+  font-weight: bold;
+}
+
+.error {
+  color: #b00020;
+}
+
+.success {
+  color: #1b6e1b;
+}
+
+/* ===== Chat area ===== */
+.chat-box {
+  border: 1px solid #999999;
+  height: 250px;
+  overflow-y: auto;
+  padding: 10px;
+  margin-top: 10px;
+  background-color: #fafafa;
+}
+
+.chat-message {
+  margin-bottom: 10px;
+  padding: 6px 10px;
+  border: 1px solid #cccccc;
+  background-color: white;
+  max-width: 80%;
+}
+
+/* Messages written by the person who is using the page */
+.chat-message.mine {
+  margin-left: auto;
+  background-color: #e6eef7;
+}
+
+.chat-label {
+  font-size: 13px;
+  color: #003366;
+  font-weight: bold;
+}
+
+/* ===== Footer ===== */
+footer {
+  border-top: 1px solid #cccccc;
+  padding: 10px 20px;
+  font-size: 14px;
+  color: #555555;
+  text-align: center;
+}
+
+/* ===== Used by JavaScript to hide and show things ===== */
+.hidden {
+  display: none;
+}
+
+/* ===== Mobile phones ===== */
+@media (max-width: 600px) {
+  .container {
+    padding: 10px;
+  }
+
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .chat-message {
+    max-width: 100%;
+  }
+
+  button {
+    width: 100%;
+  }
+}

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faculty Finder - Student Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="student-dashboard-page">
+
+  <header>
+    <h1>Student Dashboard</h1>
+    <div class="header-right">
+      <span id="welcome-text"></span>
+      <button id="logout-button" type="button">Logout</button>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- A. Search Faculty -->
+    <section class="box">
+      <h2>Search Faculty</h2>
+
+      <label for="search-type">Search by</label>
+      <select id="search-type">
+        <option value="name">Faculty Name</option>
+        <option value="department">Department</option>
+        <option value="regno">Faculty Registration Number</option>
+      </select>
+
+      <label for="search-text">Search text</label>
+      <input type="text" id="search-text" placeholder="Type here to search">
+
+      <div class="button-row">
+        <button id="search-button" type="button">Search</button>
+        <button id="show-all-button" type="button">Show All Faculty</button>
+      </div>
+
+      <p id="search-message" class="message"></p>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Reg. No.</th>
+              <th>Department</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="faculty-results"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- B. Faculty Information (hidden until a faculty is selected) -->
+    <section id="faculty-info-section" class="box hidden">
+      <h2>Faculty Information</h2>
+
+      <div class="table-wrapper">
+        <table>
+          <tbody>
+            <tr><th>Faculty Name</th><td id="info-name"></td></tr>
+            <tr><th>Department</th><td id="info-department"></td></tr>
+            <tr><th>Cabin Number</th><td id="info-cabin"></td></tr>
+            <tr><th>Current Location</th><td id="info-location"></td></tr>
+            <tr><th>Availability Status</th><td id="info-status"></td></tr>
+            <tr><th>Free Time / Time Slots</th><td id="info-slots"></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Weekly Availability</h3>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Day</th>
+              <th>Available Time</th>
+            </tr>
+          </thead>
+          <tbody id="info-weekly"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- C. Ask Faculty / Chat (hidden until a faculty is selected) -->
+    <section id="chat-section" class="box hidden">
+      <h2>Ask Faculty / Chat</h2>
+      <p>Chatting with: <strong id="chat-faculty-name"></strong></p>
+
+      <h3>Send a Question</h3>
+      <label for="question-select">Choose a question</label>
+      <select id="question-select">
+        <option value="">-- Select a question --</option>
+        <option value="When will you be available?">1. When will you be available?</option>
+        <option value="Where are you currently located?">2. Where are you currently located?</option>
+        <option value="Can I meet you today?">3. Can I meet you today?</option>
+        <option value="Can I discuss a doubt regarding my subject?">4. Can I discuss a doubt regarding my subject?</option>
+        <option value="Can I schedule an appointment with you?">5. Can I schedule an appointment with you?</option>
+        <option value="Other">6. Other (type your own question)</option>
+      </select>
+
+      <div id="custom-question-box" class="hidden">
+        <label for="custom-question">Type your question</label>
+        <input type="text" id="custom-question" placeholder="Type your own question">
+      </div>
+
+      <button id="send-question-button" type="button">Send Question</button>
+
+      <h3>Conversation</h3>
+      <div id="student-chat-box" class="chat-box"></div>
+
+      <h3>Send a Message</h3>
+      <label for="student-message-text">Type your message</label>
+      <input type="text" id="student-message-text" placeholder="Type a message">
+      <button id="send-message-button" type="button">Send</button>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Note: This project uses localStorage for demonstration purposes only. It is not a secure solution for a real university system.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
